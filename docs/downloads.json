@@ -1,0 +1,33 @@
+{
+  "repository": "ILikeVideo/HongGuoPC",
+  "packages": [
+    {
+      "fileName": "hongguo-pc-0.1.49-windows-x64.exe",
+      "platform": "windows",
+      "arch": "x86_64",
+      "bytes": 5690180,
+      "sha256": "2b1329c6d707e8afc2651e8ec06168158e730e5592f07a38c07ae0254d8626aa"
+    },
+    {
+      "fileName": "hongguo-pc-0.1.49-macos-aarch64.dmg",
+      "platform": "macos",
+      "arch": "aarch64",
+      "bytes": 8513139,
+      "sha256": "940347e65db3fac8b54370ff76aa8576771fcdec00723f38b8754b7e48f9f10d"
+    },
+    {
+      "fileName": "hongguo-pc-0.1.49-macos-x64.dmg",
+      "platform": "macos",
+      "arch": "x86_64",
+      "bytes": 8616493,
+      "sha256": "30e6f71e0be1dc658dce12af1055df580e3a58ffd32f0f495a7dc5690da57954"
+    },
+    {
+      "fileName": "hongguo-pc-0.1.49-ubuntu-amd64.deb",
+      "platform": "linux",
+      "arch": "x86_64",
+      "bytes": 9259262,
+      "sha256": "00d040e6cfa561c41b264d1f0962f887faa28a8709965f01c47f3a8eb28fbdac"
+    }
+  ]
+}

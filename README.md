@@ -19,7 +19,7 @@
 
 | 操作系统 | 安装方式与教程 |
 |---|---|
-| Windows | [64 位电脑 · EXE](https://ilikevideo.github.io/HongGuoPC/#windows) |
+| Windows | [Windows 10 / 11 · 64 位 · EXE](https://ilikevideo.github.io/HongGuoPC/#windows) |
 | macOS | [Apple 芯片与 Intel 分别下载](https://ilikevideo.github.io/HongGuoPC/#macos) |
 | Ubuntu | [64 位 · DEB](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
 
@@ -33,7 +33,7 @@
 
 [下载安装包](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-windows-x64.exe)
 
-Windows 的首次运行以系统实际提示为准。
+如安装器提示需要 Microsoft Edge WebView2，请按其官方运行库安装提示完成。
 
 <a id="macos"></a>
 ### macOS
