@@ -32,7 +32,7 @@
 
 
 
-安装包 0.1.49 测试版。请按操作系统选择安装包，不要下载 GitHub 的 Source code 作为安装程序。
+Windows 0.1.51 正式版；macOS、Ubuntu 保留 0.1.49 测试版。请按操作系统选择安装包，不要下载 GitHub 的 Source code 作为安装程序。
 
 
 
@@ -64,7 +64,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-windows-x64.exe)
+[下载安装包](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe)
 
 
 
