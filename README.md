@@ -1,140 +1,60 @@
-# 红果PC
-
-
+# 红果PC · 在电脑上用键鼠追剧
 
 <!-- hongguo-platform-navigation:start -->
 
-| 选择终端 | 描述 | 浏览器／操作系统与安装方式 |
-
-|---|---|---|
-
-| [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360 浏览器](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ 浏览器](https://hongguoweb.curatedlifefinds.com/#qq) · [UC 电脑版](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿浏览器](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克电脑版](https://hongguoweb.curatedlifefinds.com/#quark) |
-
-| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS · Apple 芯片](https://hongguopc.curatedlifefinds.com/#macos) · [macOS · Intel](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
-
-| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，支持 Android 安装、iOS 主屏幕和浏览器直接观看 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [网页版](https://hongguo-mobile-client.pages.dev/app/) |
-
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
+| 选择终端 | 使用方式 | 按系统或浏览器查看安装指南 |
+| :--- | :--- | :--- |
+| **[红果TV](https://github.com/ILikeVideo/HongGuoTV)** | 电视与盒子 | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
+| **[红果PC](https://github.com/ILikeVideo/HongGuoPC)** | 桌面安装版 | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
+| **[红果Mobile](https://github.com/ILikeVideo/HongGuoMobile)** | 手机与平板 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [网页](https://hongguo-mobile-client.pages.dev/app/) |
+| **[红果Web](https://github.com/ILikeVideo/HongGuoWeb)** | 网页与插件 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ](https://hongguoweb.curatedlifefinds.com/#qq) · [UC](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克](https://hongguoweb.curatedlifefinds.com/#quark) |
 
 <!-- hongguo-platform-navigation:end -->
 
+![桌面版示意图，宽屏播放和小窗观看](images/cover.svg)
 
+**[下载 Windows 正式版](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe)**　 · 　[macOS](#macos)　 · 　[Ubuntu](#ubuntu)　 · 　[直接用网页版观看](https://hongguo-desktop-client.pages.dev/app/)
 
-**[产品介绍与安装教程](https://hongguopc.curatedlifefinds.com/)** · **[先用网页版体验](https://hongguo-desktop-client.pages.dev/app/)** · [版本下载](https://github.com/ILikeVideo/HongGuoPC/releases)
+## 从推荐片段到整部剧
 
+在推荐页滚动鼠标滚轮切换作品。遇到喜欢的片段，进入正剧，从选集面板直接跳到想看的那一集。
 
-
-熟悉的推荐、找剧和排行榜，搭配电脑键鼠操作。选择适合系统的安装包，把喜欢的故事留在桌面。
-
-
+| 想做什么 | 怎么操作 |
+| :--- | :--- |
+| 暂停或继续 | 播放时按 <kbd>空格</kbd>，也可以点播放按钮 |
+| 边看边用电脑 | 切到小窗，拖到桌面一角。想看清画面时再切回全屏 |
+| 调整播放 | 打开播放菜单，选择倍速、清晰度或弹幕范围 |
+| 接着上次看 | 从「我的 → 历史」继续，常看的作品可以加入收藏 |
 
 ## 下载与安装
 
-
-
-Windows 0.1.51 正式版；macOS、Ubuntu 保留 0.1.49 测试版。请按操作系统选择安装包，不要下载 GitHub 的 Source code 作为安装程序。
-
-
-
-| 操作系统 | 安装方式与教程 |
-
-|---|---|
-
-| Windows | [Windows 10 / 11 · 64 位 · EXE](https://hongguopc.curatedlifefinds.com/#windows) |
-
-| macOS | [Apple 芯片与 Intel 分别下载](https://hongguopc.curatedlifefinds.com/#macos) |
-
-| Ubuntu | [64 位 · DEB](https://hongguopc.curatedlifefinds.com/#ubuntu) |
-
-
-
-<a id="windows"></a>
+| 电脑系统 | 版本 | 安装包 |
+| :--- | :--- | :--- |
+| Windows 10 / 11 · 64 位 | 0.1.51 正式版 | **[下载 EXE](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe)** |
+| macOS · Apple 芯片 | 0.1.49 测试版 | [下载 ARM64 DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-aarch64.dmg) |
+| macOS · Intel | 0.1.49 测试版 | [下载 Intel DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-x64.dmg) |
+| Ubuntu · 64 位 | 0.1.49 测试版 | [下载 AMD64 DEB](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-ubuntu-amd64.deb) |
 
 ### Windows
 
-
-
-1. 下载 Windows 安装包，双击 EXE。
-
-2. 按安装向导选择位置并完成安装。
-
-3. 从开始菜单或桌面打开“红果PC”。
-
-4. 后续升级直接安装新版，保留原有应用数据。
-
-
-
-[下载安装包](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe)
-
-
-
-如安装器提示需要 Microsoft Edge WebView2，请按其官方运行库安装提示完成。
-
-
-
-<a id="macos"></a>
+双击下载好的 EXE，按向导安装，从开始菜单打开「红果PC」。如果提示缺少 Microsoft Edge WebView2，按微软运行库提示完成安装。升级时可直接覆盖安装。
 
 ### macOS
 
+打开苹果菜单 →「关于本机」，看“芯片”或“处理器”一栏。M 系列选 Apple 芯片版，Intel 处理器选 Intel 版。打开 DMG，把「红果PC」拖进「应用程序」。
 
-
-1. 点击苹果菜单“关于本机”，确认是 Apple 芯片还是 Intel。
-
-2. 下载对应 DMG，双击打开后将“红果PC”拖到“应用程序”。
-
-3. 在“应用程序”中打开红果PC。
-
-4. 如果系统阻止打开，先确认下载来自本仓库，再使用“系统设置 → 隐私与安全性”中提供的打开操作。
-
-
-
-[Apple 芯片下载](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-aarch64.dmg) · [Intel 下载](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-x64.dmg)
-
-
-
-安装包暂未提供 Apple 公证，不要求关闭系统安全保护。
-
-
-
-<a id="ubuntu"></a>
+> 当前测试版尚未经过 Apple 公证。遇到系统提醒，请先核实下载来源，保留系统安全保护。
 
 ### Ubuntu
 
+用软件安装器打开 DEB，安装后在应用列表里启动。系统需提供相应的 WebKitGTK 运行库。也可以在下载目录打开终端运行以下命令。
 
-
-1. 下载 Ubuntu 的 DEB 安装包。
-
-2. 使用系统软件安装器打开文件，确认安装。
-
-3. 也可以在下载目录执行：sudo apt install ./hongguo-pc-0.1.49-ubuntu-amd64.deb
-
-4. 安装后从应用列表打开“红果PC”。
-
-
-
-[下载安装包](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-ubuntu-amd64.deb)
-
-
-
-适用于提供所需 WebKitGTK 运行库的 Ubuntu 系统。
-
-
-
-## 日常使用
-
-
-
-- **专注当前的故事**：推荐片段和正剧连播，播放侧栏随时操作。
-
-- **键鼠更顺手**：空格暂停，滚轮切换，支持全屏观看。
-
-- **随时切回工作**：安装版提供系统窗口功能，具体入口以当前系统为准。
-
-
-
-本仓库提供产品介绍、安装教程与可分发安装包。账号信息与个人记录请勿提交到公开 Issue；使用反馈请附上系统、版本和具体操作。
-
+```bash
+sudo apt install ./hongguo-pc-0.1.49-ubuntu-amd64.deb
+```
 
 ## 交流与更新
 
-[红果全家桶频道](https://t.me/HongGuoTVPublish) · [红果全家桶交流群](https://t.me/HongGuoTVJiaoLiu)
+[产品官网](https://hongguopc.curatedlifefinds.com/) · [历史版本](https://github.com/ILikeVideo/HongGuoPC/releases) · [更新频道](https://t.me/HongGuoTVPublish) · [交流群](https://t.me/HongGuoTVJiaoLiu) · [反馈问题](https://github.com/ILikeVideo/HongGuoPC/issues)
+
+红果PC 为非官方客户端。公开反馈时请注明系统、版本和操作步骤，隐去个人账号与观看记录。
