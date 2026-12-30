@@ -12,31 +12,34 @@
       "url": "https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe"
     },
     {
-      "fileName": "hongguo-pc-0.1.49-macos-aarch64.dmg",
+      "fileName": "hongguo-pc-0.1.53-macos-aarch64.dmg",
       "platform": "macos",
       "arch": "aarch64",
-      "bytes": 8513139,
-      "sha256": "940347e65db3fac8b54370ff76aa8576771fcdec00723f38b8754b7e48f9f10d",
-      "version": "0.1.49",
-      "channel": "beta"
+      "bytes": 8612970,
+      "sha256": "03622b825a8dd28443b9a4e283b317b99da6a5da92fead26ccff377ce849814f",
+      "version": "0.1.53",
+      "channel": "beta",
+      "url": "https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-macos-aarch64.dmg"
     },
     {
-      "fileName": "hongguo-pc-0.1.49-macos-x64.dmg",
+      "fileName": "hongguo-pc-0.1.53-macos-x64.dmg",
       "platform": "macos",
       "arch": "x86_64",
-      "bytes": 8616493,
-      "sha256": "30e6f71e0be1dc658dce12af1055df580e3a58ffd32f0f495a7dc5690da57954",
-      "version": "0.1.49",
-      "channel": "beta"
+      "bytes": 8742367,
+      "sha256": "ecc34490946569e5a4cb2c63903f7533eba7aa2361bccbd69497c957bb86fcd9",
+      "version": "0.1.53",
+      "channel": "beta",
+      "url": "https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-macos-x64.dmg"
     },
     {
-      "fileName": "hongguo-pc-0.1.49-ubuntu-amd64.deb",
+      "fileName": "hongguo-pc-0.1.53-ubuntu-amd64.deb",
       "platform": "linux",
       "arch": "x86_64",
-      "bytes": 9259262,
-      "sha256": "00d040e6cfa561c41b264d1f0962f887faa28a8709965f01c47f3a8eb28fbdac",
-      "version": "0.1.49",
-      "channel": "beta"
+      "bytes": 9348124,
+      "sha256": "4bf88cec90eb067b9110b7b79af8cdb8478689e34dc24ac2c05c9a9abe41dbc5",
+      "version": "0.1.53",
+      "channel": "beta",
+      "url": "https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-ubuntu-amd64.deb"
     }
   ]
 }

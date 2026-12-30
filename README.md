@@ -31,9 +31,9 @@
 | 电脑系统 | 版本 | 安装包 |
 | :--- | :--- | :--- |
 | Windows 10 / 11 · 64 位 | 0.1.51 正式版 | **[下载 EXE](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.51/hongguo-pc-0.1.51-windows-x64.exe)** |
-| macOS · Apple 芯片 | 0.1.49 测试版 | [下载 ARM64 DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-aarch64.dmg) |
-| macOS · Intel | 0.1.49 测试版 | [下载 Intel DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-macos-x64.dmg) |
-| Ubuntu · 64 位 | 0.1.49 测试版 | [下载 AMD64 DEB](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.49-beta/hongguo-pc-0.1.49-ubuntu-amd64.deb) |
+| macOS · Apple 芯片 | 0.1.53 测试版 | [下载 ARM64 DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-macos-aarch64.dmg) |
+| macOS · Intel | 0.1.53 测试版 | [下载 Intel DMG](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-macos-x64.dmg) |
+| Ubuntu · 64 位 | 0.1.53 测试版 | [下载 AMD64 DEB](https://github.com/ILikeVideo/HongGuoPC/releases/download/v0.1.53-beta/hongguo-pc-0.1.53-ubuntu-amd64.deb) |
 
 ### Windows
 
@@ -50,7 +50,7 @@
 用软件安装器打开 DEB，安装后在应用列表里启动。系统需提供相应的 WebKitGTK 运行库。也可以在下载目录打开终端运行以下命令。
 
 ```bash
-sudo apt install ./hongguo-pc-0.1.49-ubuntu-amd64.deb
+sudo apt install ./hongguo-pc-0.1.53-ubuntu-amd64.deb
 ```
 
 ## 交流与更新
